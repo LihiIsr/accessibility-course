@@ -2,34 +2,34 @@ function ExecuteScript(strId)
 {
   switch (strId)
   {
-      case "6T7qk7LcSen":
+      case "6Mm3vqcmlw1":
         Script1();
         break;
-      case "6al8QIUBdZT":
+      case "6PXjG9aOFZI":
         Script2();
         break;
-      case "63TWgUKOpBr":
+      case "5sOS7bFoABa":
         Script3();
         break;
-      case "6CVM5ePQFZb":
+      case "6O5Zyf9RuQF":
         Script4();
         break;
-      case "629gJ8ExoSc":
+      case "6jhlUkwhMSl":
         Script5();
         break;
-      case "6gspVgcjDEq":
+      case "5ycI2sUqzgS":
         Script6();
         break;
-      case "6ph0yhxlZNl":
+      case "5fqUseC1kIN":
         Script7();
         break;
-      case "6EhkAEqDjVJ":
+      case "68s75ZySrSA":
         Script8();
         break;
-      case "6f2buReB1lt":
+      case "6qT88NrMY5s":
         Script9();
         break;
-      case "6mrodwyBVBk":
+      case "5bEqcJ9TgdJ":
         Script10();
         break;
   }

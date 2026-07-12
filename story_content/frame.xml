@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns00011100101" textdirection="rtl" textengine="DirectWrite" device="true" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4FBDF4">
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npxnabnsnfns00011000101" textdirection="rtl" textengine="DirectWrite" device="true" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4FBDF4">
   <layouts>
-    <layout name="npnxnanbsnfns00011100101" font="Lato" controllayout="npnxnanbsnfns00011100101" colorscheme="pxabnsnfns00011100101" string_table="pxabnsnfns00011100101" />
-    <layout name="pxabnsnfns00011100101" font="Lato" controllayout="pxabnsnfns00011100101" colorscheme="pxabnsnfns00011100101" string_table="pxabnsnfns00011100101" />
-    <layout name="npxnabnsnfns00011100101" font="Lato" controllayout="npxnabnsnfns00011100101" colorscheme="pxabnsnfns00011100101" string_table="pxabnsnfns00011100101" />
-    <layout name="npnxnanbnsnfns00011100101" font="Lato" controllayout="npnxnanbnsnfns00011100101" colorscheme="pxabnsnfns00011100101" string_table="pxabnsnfns00011100101" />
-    <layout name="pxabnsnfns00011100100" font="Lato" controllayout="pxabnsnfns00011100100" colorscheme="pxabnsnfns00011100101" string_table="pxabnsnfns00011100101" />
-    <layout name="pnxanbnsnfns00011100101" font="Lato" controllayout="pnxanbnsnfns00011100101" colorscheme="pxabnsnfns00011100101" string_table="pxabnsnfns00011100101" />
+    <layout name="npnxnanbsnfns00011000101" font="Lato" controllayout="npnxnanbsnfns00011000101" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
+    <layout name="pxabnsnfns00011000101" font="Lato" controllayout="pxabnsnfns00011000101" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
+    <layout name="npxnabnsnfns00011000101" font="Lato" controllayout="npxnabnsnfns00011000101" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
+    <layout name="npnxnanbnsnfns00011000101" font="Lato" controllayout="npnxnanbnsnfns00011000101" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
+    <layout name="pxabnsnfns00011000100" font="Lato" controllayout="pxabnsnfns00011000100" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
+    <layout name="pnxanbnsnfns00011100101" font="Lato" controllayout="pnxanbnsnfns00011100101" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
+    <layout name="pnxanbnsnfns00011000101" font="Lato" controllayout="pnxanbnsnfns00011000101" colorscheme="npxnabnsnfns00011000101" string_table="npxnabnsnfns00011000101" />
   </layouts>
   <control_options>
     <optiongroups>
@@ -14,7 +15,7 @@
         <options>
           <option name="title_enabled" value="true">
             <options>
-              <option name="title_text" value="לומדת נגישות" />
+              <option name="title_text" value="לומדת נגישות | &amp;#169; ליהי ישראלי" />
             </options>
           </option>
           <option name="logo_enabled" value="false">
@@ -106,7 +107,7 @@
     </optiongroups>
   </control_options>
   <control_layouts>
-    <control_layout name="npnxnanbsnfns00011100101">
+    <control_layout name="npnxnanbsnfns00011000101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -121,7 +122,7 @@
       <control name="submit" enabled="true" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="true" />
+      <control name="resources" enabled="false" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -131,7 +132,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns00011100101">
+    <control_layout name="pxabnsnfns00011000101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -146,7 +147,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="true" />
+      <control name="resources" enabled="false" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -156,7 +157,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npxnabnsnfns00011100101">
+    <control_layout name="npxnabnsnfns00011000101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -171,7 +172,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="true" />
+      <control name="resources" enabled="false" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -181,7 +182,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npnxnanbnsnfns00011100101">
+    <control_layout name="npnxnanbnsnfns00011000101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -196,7 +197,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="true" />
+      <control name="resources" enabled="false" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -206,7 +207,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns00011100100">
+    <control_layout name="pxabnsnfns00011000100">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -221,7 +222,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="true" />
+      <control name="resources" enabled="false" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -256,9 +257,34 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
+    <control_layout name="pnxanbnsnfns00011000101">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="false" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
   </control_layouts>
   <colorschemes>
-    <colorscheme name="pxabnsnfns00011100101">
+    <colorscheme name="npxnabnsnfns00011000101">
       <color_group name="accessibility">
         <group_colors>
           <color name="focus_rect">
@@ -1435,7 +1461,7 @@
     </colorscheme>
   </colorschemes>
   <string_tables>
-    <string_table name="pxabnsnfns00011100101">
+    <string_table name="npxnabnsnfns00011000101">
       <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
       <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
       <string id="acc_correct_choice">%answer% (correct choice)</string>
@@ -1634,11 +1660,9 @@
             <slidelink slideid="_player.6DpNI2JGqSJ.6h83ZgroiFh" displaytext="לקות ראייה" expand="false" type="slide" translationId="6YnkxHzQf3J" />
           </links>
         </slidelink>
-        <slidelink slideid="_player.5ckbpjyWWCM" displaytext="סיכום+ תרגול" expand="true" type="slide" translationId="66um5pH4OcI">
+        <slidelink slideid="_player.5ckbpjyWWCM" displaytext="לסיכום" expand="true" type="slide" translationId="66um5pH4OcI">
           <links>
-            <slidelink slideid="_player.5ckbpjyWWCM.5uGNfzizeV9" displaytext="סיכום- עקרונות" expand="false" type="slide" translationId="6li3VNQ1K2N" />
-            <slidelink slideid="_player.5ckbpjyWWCM.5vfFRAQ4wpB" displaytext="תרגול" expand="false" type="slide" translationId="5ln6csepmPr" />
-            <slidelink slideid="_player.5ckbpjyWWCM.5ZrXAAJcvdk" displaytext="פתיח" expand="false" type="slide" translationId="6Yl33sOlMtO" />
+            <slidelink slideid="_player.5ckbpjyWWCM.5uGNfzizeV9" displaytext="עקרונות" expand="false" type="slide" translationId="6li3VNQ1K2N" />
           </links>
         </slidelink>
       </links>
